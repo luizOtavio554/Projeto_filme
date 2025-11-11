@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-br"> 
 
 <head>
     <meta charset="UTF-8">
@@ -32,10 +32,10 @@
     <div class="carousel">
   <button id="prev" class="btn">❮</button>
   <div class="carousel-track">
-    <a href="./filme_interestelar.js"><img src="https://play-lh.googleusercontent.com/em2griqrHoxmxEss_WM5Fi2iqSEKrEfLNAltjX54lREOR0nz0du__KuSi2bA_YNjS4w" alt=""></a>
-    <a href="./filmes_carros.php"><img src="https://www.cafecomfilme.com.br/media/k2/items/cache/e13ee4b62d3db96de4569a439ec6257c_XL.jpg" alt=""></a>
+    <a href="./filme_interestelar.html"><img src="https://play-lh.googleusercontent.com/em2griqrHoxmxEss_WM5Fi2iqSEKrEfLNAltjX54lREOR0nz0du__KuSi2bA_YNjS4w" alt=""></a>
+    <a href="./filmes_carros.html"><img src="https://www.cafecomfilme.com.br/media/k2/items/cache/e13ee4b62d3db96de4569a439ec6257c_XL.jpg" alt=""></a>
     <a href="./filme_robocop.js"><img src="https://upload.wikimedia.org/wikipedia/pt/7/76/RoboCop_%281987%29.jpg" alt=""></a>
-    <a href="./filme_cm.js"><img src="https://m.media-amazon.com/images/M/MV5BOWZlMjQ3NjMtMTFlNi00OGYyLWI1MWQtOWI3M2RkODNlYmQwXkEyXkFqcGc@._V1_.jpgf" alt=""></a><
+    <a href="./filme_cm.html"><img src="https://m.media-amazon.com/images/M/MV5BOWZlMjQ3NjMtMTFlNi00OGYyLWI1MWQtOWI3M2RkODNlYmQwXkEyXkFqcGc@._V1_.jpgf" alt=""></a><
   </div>
   <button id="next" class="btn">❯</button>
 </div>

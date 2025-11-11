@@ -22,7 +22,7 @@ body {
     width: 100%;
     z-index: 1000;
     height: 60px;
-    border-radius: 30px;
+    border-radius: 0 0 30px 30px;
 }
 
 .logo img {
@@ -123,9 +123,9 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 70px;
+  height: 60px;
   font-size: 15px;
-  border-radius: 30px;
+  border-radius: 30px 30px 0 0 ;
   
 }
 
@@ -146,6 +146,80 @@ body {
 .footer-links span {
     color: #ffffff;
 }
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+
+}
+
+.carousel-track {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  transition: transform 0.6s ease;
+}
+
+.carousel img {
+  width: 250px;
+  height: 370px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.4s, opacity 0.4s;
+}
+
+
+.carousel img.active {
+  transform: scale(1.3);
+  opacity: 1;
+  z-index: 3;
+}
+
+/* Laterais menores */
+.carousel img.left,
+.carousel img.right {
+  transform: scale(0.9);
+  opacity: 0.7;
+}
+
+/* Mais afastadas */
+.carousel img.hidden {
+  transform: scale(0.7);
+  opacity: 0.3;
+}
+
+.btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: white;
+  font-size: 30px;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 10px;
+  transition: background 0.3s;
+  z-index: 10;
+}
+
+.btn:hover {
+  background: rgba(255, 0, 76, 0.6);
+}
+
+#prev {
+  left: 20px;
+}
+
+#next {
+  right: 20px;
+}
+
 
 @media (max-width: 1200px) {
     .container {
@@ -222,77 +296,87 @@ body {
     .footer-links {
         margin-top: 5px;
     }
-}
-.carousel {
-  position: relative;
-  width: 100%;
-  height: 550px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  overflow: hidden;
 
-}
+    .carousel {
+    position: relative;
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
 
-.carousel-track {
-  display: flex;
-  align-items: center;
-  gap: 50px;
-  transition: transform 0.6s ease;
-}
+    }
 
-.carousel img {
-  width: 250px;
-  height: 370px;
-  object-fit: cover;
-  border-radius: 15px;
-  transition: transform 0.4s, opacity 0.4s;
-}
+    .carousel-track {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    transition: transform 0.6s ease;
+    }
+
+    .carousel img {
+    width: 250px;
+    height: 370px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: transform 0.4s, opacity 0.4s;
+    }
 
 
-.carousel img.active {
-  transform: scale(1.3);
-  opacity: 1;
-  z-index: 3;
-}
+    .carousel img.active {
+    transform: scale(1.0);
+    opacity: 1;
+    z-index: 3;
+    }
 
-/* Laterais menores */
-.carousel img.left,
-.carousel img.right {
-  transform: scale(0.9);
-  opacity: 0.7;
-}
+    /* Laterais menores */
+    .carousel img.left,
+    .carousel img.right {
+    transform: scale(0.7);
+    opacity: 0.7;
+    }
 
-/* Mais afastadas */
-.carousel img.hidden {
-  transform: scale(0.7);
-  opacity: 0.3;
-}
+    /* Mais afastadas */
+    .carousel img.hidden {
+    transform: scale(0.5);
+    opacity: 0.3;
+    }
 
-.btn {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(0,0,0,0.4);
-  color: white;
-  font-size: 30px;
-  border: none;
-  cursor: pointer;
-  padding: 10px 20px;
-  border-radius: 10px;
-  transition: background 0.3s;
-  z-index: 10;
-}
+    .btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.4);
+    color: white;
+    font-size: 30px;
+    border: none;
+    cursor: pointer;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: background 0.3s;
+    z-index: 10;
+    
+    }
 
-.btn:hover {
-  background: rgba(255, 0, 76, 0.6);
-}
+    .btn:hover {
+    background: rgba(255, 0, 76, 0.6);
 
-#prev {
-  left: 20px;
-}
+    }
 
-#next {
-  right: 20px;
+    #prev {
+    left: 10px;
+    padding: 5px;
+    width: 30px;
+
+    }
+
+    #next {
+    right: 10px;
+    padding: 5px;
+    width: 30px;
+
+    }
+
 }
 

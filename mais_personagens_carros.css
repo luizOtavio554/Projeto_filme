@@ -1,0 +1,112 @@
+/* ========================================= */
+/*          ESTILOS DO MENU DE NAVEGAÇÃO     */
+/* ========================================= */
+
+.menu {
+    width: 100%;
+    background-color: #141414;
+    padding: 10px 40px; /* Espaçamento interno */
+    display: flex;
+    justify-content: space-between; /* Alinha o logo à esquerda e os links à direita */
+    align-items: center;
+    box-sizing: border-box;
+    position: sticky; /* Faz o menu ficar fixo no topo */
+    top: 0;
+    z-index: 100; /* Garante que o menu fique sobre outros elementos */
+}
+
+.logo img {
+    height: 40px; /* Altura do logo */
+}
+
+.menu-links {
+    list-style: none; /* Remove os pontos da lista */
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 25px; /* Espaçamento entre os links */
+}
+
+.menu-links a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+.menu-links a:hover {
+    color: #fff; /* Cor ao passar o mouse */
+}
+
+/* Botão de toggle (hambúrguer) - escondido em telas grandes */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ========================================= */
+/*          CSS PARA TELAS PEQUENAS (Mobile) */
+/* ========================================= */
+
+@media (max-width: 768px) {
+    .menu {
+        padding: 10px 20px; /* Menos padding em telas menores */
+    }
+
+    /* Mostra o botão de hambúrguer */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Esconde a lista de links por padrão */
+    .menu-links {
+        display: none; /* Esconde o menu */
+        position: absolute;
+        top: 60px; /* Altura do menu */
+        left: 0;
+        width: 100%;
+        background-color: #141414;
+        flex-direction: column; /* Links em coluna */
+        align-items: center;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    /* Classe que o JavaScript vai adicionar para mostrar o menu */
+    .menu-links.active {
+        display: flex;
+    }
+}
+
+
+/* ========================================= */
+/*          ESTILOS DOS CARDS (Já existentes)*/
+/* ========================================= */
+
+/* ... (cole aqui o resto do seu CSS dos cards que te enviei antes) ... */
+
+body {
+    background-color: #333;
+    color: aliceblue;
+    font-family: sans-serif;
+    margin: 0; /* Remove margens padrão do body */
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    min-height: 100vh;
+    gap: 20px;
+    /* O margin-top não é mais necessário pois o menu ocupa o topo */
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+/* ... (resto do CSS) ... */

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personagens</title>
+    <!-- Lembre-se de que o CSS agora está em um único arquivo -->
+    <link rel="stylesheet" href="./mais_personagens_carros.css">
+</head>
+
+<body>
+
+    <!-- SEU MENU DE NAVEGAÇÃO ADICIONADO AQUI -->
+    <nav class="menu">
+        <div class="logo">
+            <!-- Caminho da imagem corrigido -->
+            <img src="assets/filmes_img/SENAIFLIX.png" alt="Senaiflix" />
+        </div>
+
+        <!-- Botão toggle (hambúrguer) para mobile -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+
+        <!-- Links de navegação -->
+        <ul class="menu-links" id="menu-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="contato.php">Contato</a></li>
+            <li><a href="sobre.php">Sobre</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="title">
+            <h1>Mais Personagens:</h1>
+        </div>
+
+        <div class="cards">
+            <!-- Card 1: Guido -->
+            <div class="card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="assets/filmes_img/Guido.png" alt="Personagem Guido" />
+                    </div>
+                    <div class="card-back">
+                        <h6>Guido</h6>
+                        <p>"Pit stop!"</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2: Doc Hudson -->
+            <div class="card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="assets/filmes_img/Doc Hudson.png" alt="Personagem Doc Hudson" />
+                    </div>
+                    <div class="card-back">
+                        <h6>Doc Hudson</h6>
+                        <p>"Vire à direita para fazer uma curva à esquerda."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ... (restante dos seus cards) ... -->
+
+        </div> <!-- Fim da div .cards -->
+    </div> <!-- Fim da div .container -->
+
+    <!-- Adicione o link para o arquivo JavaScript antes de fechar o </body> -->
+    <script src="assets/script.js"></script>
+
+</body>
+</html>

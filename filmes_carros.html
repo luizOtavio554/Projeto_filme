@@ -3,55 +3,157 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width= , initial-scale=1.0">
-    <title>Carros</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carros - Personagens</title>
     <link rel="stylesheet" href="filme_carros.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@700&family=Bebas+Neue&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
+    <!-- INÍCIO DO MENU DE NAVEGAÇÃO -->
+    <nav class="menu">
+        <div class="logo">
+            <img src="assets/filmes_img/SENAIFLIX.png" alt="Senaiflix Logo" />
+        </div>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">☰</button>
+
+        <ul class="menu-links" id="menu-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="contato.php">Contato</a></li>
+            <li><a href="sobre.php">Sobre</a></li>
+        </ul>
+    </nav>
+    <!-- FIM DO MENU DE NAVEGAÇÃO -->
+
     <div class="container">
         <div class="title">
-            <h1>Personagem:</h1>
+            <h1>Personagens Principais</h1>
         </div>
+
         <div class="cards">
+            <!-- Card 1: Relâmpago McQueen -->
             <div class="card">
                 <div class="card-inner">
-                    <div class="card-front" id="mcqueen_frente">
-                        <img src="assets\filmes_img\McQueen.jpg" alt="McQueen" />
+                    <div class="card-front">
+                        <img src="assets/filmes_img/McQueen.jpg" alt="Relâmpago McQueen" />
                     </div>
-                    <div class="card-back" id="mcqueen_verso">
-                        <h6>McQueen</h6>
-                        <p>O Relâmpago McQueen!!</p>
+                    <div class="card-back">
+                        <h6>Relâmpago McQueen</h6>
+                        <p>"Velocidade. Eu sou a velocidade."</p>
                     </div>
                 </div>
             </div>
+
+            <!-- Card 2: Mate -->
             <div class="card">
                 <div class="card-inner">
-                    <div class="card-front" id="Mate-frente">
-                        <img src="assets\filmes_img\Mate.png" alt="Mate" />
+                    <div class="card-front">
+                        <img src="assets/filmes_img/Mate.png" alt="Tom Mate" />
                     </div>
-                    <div class="card-back" id="Mate-verso">
-                        <h6>Mate</h6>
-                        <p>Mate !!</p>
+                    <div class="card-back">
+                        <h6>Tom Mate</h6>
+                        <p>"Eu sou o melhor amigo do Relâmpago McQueen!"</p>
                     </div>
                 </div>
             </div>
+
+            <!-- ... (cole o restante dos seus cards aqui para não ficar muito longo ) ... -->
+            
             <div class="card">
                 <div class="card-inner">
-                    <div class="card-front" id="rei-frente">
-                        <img src="assets\filmes_img\rei.png" alt="rei" />
+                    <div class="card-front">
+                        <img src="assets/filmes_img/rei.png" alt="O Rei, Strip Weathers" />
                     </div>
-                    <div class="card-back" id="Mate-verso">
-                        <h6>rei</h6>
-                        <p>rei !!</p>
+                    <div class="card-back">
+                        <h6>O Rei</h6>
+                        <p>"Você precisa de uma boa equipe."</p>
                     </div>
                 </div>
             </div>
-        
+
+            <div class="card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="assets/filmes_img/Doc Hudson.png" alt="Doc Hudson" />
+                    </div>
+                    <div class="card-back">
+                        <h6>Doc Hudson</h6>
+                        <p>"Não é só uma taça vazia."</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="assets/filmes_img/Chick-Hicks.png" alt="Chick Hicks" />
+                    </div>
+                    <div class="card-back">
+                        <h6>Chick Hicks</h6>
+                        <p>"Kachigga! Kachigga!"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="assets/filmes_img/Flo.png" alt="Flo" />
+                    </div>
+                    <div class="card-back">
+                        <h6>Flo</h6>
+                        <p>"O melhor óleo da estrada 66."</p>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <!-- Seção Sobre/Logo -->
+        <div class="footer-about">
+            <div class="logo">
+                <img src="assets/filmes_img/SENAIFLIX.png" alt="Senaiflix Logo">
+            </div>
+            <p>Sua plataforma para explorar o universo dos filmes. Descubra, assista e divirta-se.</p>
+        </div>
+
+    
+        <div class="footer-links">
+            <h4>Navegação</h4>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="sobre.php">Sobre Nós</a></li>
+                <li><a href="contato.php">Contato</a></li>
+                <li><a href="#">Termos de Serviço</a></li>
+                <li><a href="#">Política de Privacidade</a></li>
+            </ul>
+        </div>
+
+    
+        <div class="footer-social">
+            <h4>Siga-nos</h4>
+            <div class="social-icons">
+                <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
     </div>
+
+    
+    <div class="footer-bottom">
+        <p>&copy; 2024 SENAIFLIX. Todos os direitos reservados.</p>
+    </div>
+</footer>
+
+<script src="filmes_carros.js"></script>
 
 </body>
 
